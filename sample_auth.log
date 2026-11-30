@@ -48,4 +48,9 @@
 2026-11-30 09:47:40 username=admin ip=192.168.1.10 status=SUCCESS
 2026-11-30 09:48:45 username=arun ip=192.168.1.13 status=FAILED
 2026-11-30 09:49:50 username=rahul ip=192.168.1.11 status=SUCCESS
+2026-11-30 09:50:00 username=admin ip=192.168.1.99 status=FAILED
+2026-11-30 09:50:20 username=admin ip=192.168.1.99 status=FAILED
+2026-11-30 09:50:40 username=admin ip=192.168.1.99 status=FAILED
+2026-11-30 09:50:50 username=admin ip=192.168.1.99 status=FAILED
+2026-11-30 09:51:10 username=admin ip=192.168.1.99 status=FAILED
 INVALID LOG ENTRY
