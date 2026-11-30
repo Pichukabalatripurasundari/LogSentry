@@ -31,3 +31,29 @@ No real user credentials or private system logs are used.
 
 ## Author
 Cybersecurity Intern
+
+
+## Week 2 - Brute-force Detection
+
+### Features
+- Counts failed login attempts per IP address.
+- Displays top 5 IP addresses.
+- Detects 5 or more failed attempts within 2 minutes.
+- Uses datetime and sliding time windows.
+- Supports configurable threshold and time window.
+- Skips malformed log entries.
+
+### Testing
+Automated tests are written using pytest.
+
+Run tests:
+python -m pytest -v
+
+### Detection Rule
+An IP address is flagged when it has at least
+5 failed login attempts within a 2-minute window.
+
+### Ethical and Legal Note
+This project uses generated sample authentication logs only.
+Only analyse systems you own or have permission to test.
+
